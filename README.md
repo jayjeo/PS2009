@@ -6,7 +6,7 @@
 - Pierce, J.R., Schott, P.K., 2009. Concording US harmonized system categories over time. National bureau of economic research.
 
 # 합성품목번호-HSK 매칭 뷰어 (exe 프로그램)
-- 아래 Dropbox 링크에서 다운로드 받아서 사용
+- 아래 링크에서 다운로드 받아서 사용
 - [https://home-7k2m.synology.me:5001/d/s/18FSSMgz7Qqkv7X5m5qjo1ZLYy9Fnort/KyeL8l9eLr0gHFmR3sdzZUmzjn8hdMyO-OLtA84EeZg0](https://home-7k2m.synology.me:5001/d/s/18FSSMgz7Qqkv7X5m5qjo1ZLYy9Fnort/KyeL8l9eLr0gHFmR3sdzZUmzjn8hdMyO-OLtA84EeZg0)
 
 # STATA와 Python 코드

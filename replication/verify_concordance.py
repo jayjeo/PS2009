@@ -17,7 +17,10 @@ import os
 # ─────────────────────────────────────────────────────────────────────────────
 # 작업 디렉토리
 # ─────────────────────────────────────────────────────────────────────────────
-WORK_DIR = "/mnt/d/JJ Dropbox/KCTDI_Research/덤핑방지 수입동향 모니터링/품목분류표/Pierce&Schott"
+# 입력 자료(t12.dta)가 있는 폴더. 그 자료는 저자 소속기관의 대외비이므로
+# 본 저장소에 포함하지 않는다. 환경변수 HSK_DATA_DIR 로 지정하거나
+# 이 파일을 자료와 같은 폴더에 두고 실행한다.
+WORK_DIR = os.environ.get("HSK_DATA_DIR", ".")
 os.chdir(WORK_DIR)
 
 
@@ -126,6 +129,12 @@ for year in range(2010, 2027):
         df.rename(columns={"HSlist_year": "year"}, inplace=True)
         df["year"] = df["year"].round().astype(int)
         panels.append(df)
+
+if not panels:
+    raise SystemExit(
+        "연도별 코드 목록(HSlist_2010.dta ~ HSlist_2026.dta)을 찾지 못하였다."
+        " 이 자료는 저자 소속기관의 대외비이므로 본 저장소에 포함하지 않는다."
+        " PHASE 1(합성품목번호 부여)까지는 t12.dta 만으로 실행된다.")
 
 panel = pd.concat(panels, ignore_index=True)
 panel.drop_duplicates(subset=["HSK", "year"], inplace=True)

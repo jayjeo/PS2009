@@ -11,13 +11,13 @@
   - STATA code: korean_hsk_concordance.do
   - Python code: verify_concordance.py
 
-# [replication 폴더](github.com/jayjeo/PS2009/blob/main/replication/00_README.md)
+# [replication 폴더](https://github.com/jayjeo/PS2009/blob/main/replication/00_README.md)
 - 재현 코드(STATA 및 Python)와 중간 산출물을 제공
 
-# [replication/paper_appendix 폴더](github.com/jayjeo/PS2009/blob/main/replication/paper_appendix/00_README.md)
+# [replication/paper_appendix 폴더](https://github.com/jayjeo/PS2009/blob/main/replication/paper_appendix/00_README.md)
 - 논문에 사용된 표의 검산용 CSV 6종을 제공
 
-# [online_supplement 폴더](github.com/jayjeo/PS2009/blob/main/online_supplement/00_README.md)
+# [online_supplement 폴더](https://github.com/jayjeo/PS2009/blob/main/online_supplement/00_README.md)
 - 온라인 부록 CSV 14종을 제공
 
 # Python 코드의 실행

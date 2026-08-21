@@ -2,7 +2,7 @@
   korean_hsk_concordance.do
   ─────────────────────────────────────────────────────────────────────────────
   한국 HSK 코드의 시계열 연계표(concordance) 구축
-  Pierce & Schott (2012) "Concording U.S. HS Codes Over Time" 방법론의 한국 적용
+  Pierce & Schott (2009, NBER WP 14837) "Concording U.S. Harmonized System Categories Over Time" 방법론의 한국 적용
 
   ─────────────────────────────────────────────────────────────────────────────
   방법론 개요:

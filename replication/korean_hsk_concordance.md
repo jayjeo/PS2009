@@ -15,7 +15,7 @@
 
 ## 1. 개요
 
-`korean_hsk_concordance.do`는 Pierce & Schott (2012) "Concording U.S. HS Codes Over Time" 방법론을 한국 HSK 코드에 적용한 Stata 코드이다.
+`korean_hsk_concordance.do`는 Pierce & Schott (2009, NBER Working Paper No. 14837) "Concording U.S. Harmonized System Categories Over Time" 방법론을 한국 HSK 코드에 적용한 Stata 코드이다. 같은 저자들의 2012년 논문(HS 코드와 SIC/NAICS 산업분류 사이의 매핑)은 주제가 다른 별개의 연구다.
 
 **목표:** 2010~2026년 기간 동안 변경된 한국 HSK 10자리 코드들을 "가족(family)"으로 묶어, 시계열에서 동일한 상품 바구니를 추적할 수 있는 `syntheticID`를 모든 HSK 코드에 부여한다.
 
